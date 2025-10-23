@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 1500px;
+        height: 301px;
+        border: 2px solid #ddd;
+      }
+      img {
+        transition: all 5s;
+      }
+      /* 先平移后旋转 */
+      .box:hover img {
+        transform: translate(1200px) rotate(360deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <img src="./tyre.png" alt="" />
+    </div>
+  </body>
+</html>

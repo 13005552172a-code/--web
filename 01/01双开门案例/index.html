@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .box {
+        display: flex;
+        margin: 0 auto;
+        width: 1366px;
+        height: 600px;
+        background-image: url(./image/bg.jpg);
+        overflow: hidden;
+      }
+      .box .left,
+      .box .right {
+        width: 50%;
+        height: 600px;
+        background-image: url(./image/fm.jpg);
+        background-color: azure;
+        transition: all 1s;
+      }
+      .right {
+        background-position: right 0;
+      }
+      .box:hover .right {
+        transform: translate(100%);
+      }
+      .box:hover .left {
+        transform: translate(-100%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="left"></div>
+      <div class="right"></div>
+    </div>
+  </body>
+</html>

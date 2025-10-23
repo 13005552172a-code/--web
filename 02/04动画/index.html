@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: pink;
+        /* animation: change 2s linear; */
+        animation: change 2s linear 1s infinite alternate;
+        /* 停留在结束状态 */
+        /* animation: change 8s forwards; */
+      }
+      .box:hover {
+        animation-play-state: paused;
+      }
+      /* @keyframes change {
+        from {
+          width: 220px;
+        }
+        to {
+          width: 800px;
+        }
+      } */
+      @keyframes change {
+        0% {
+          width: 200px;
+          height: 100px;
+        }
+        20% {
+          width: 500px;
+          height: 300px;
+        }
+        100% {
+          width: 800px;
+          height: 500px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

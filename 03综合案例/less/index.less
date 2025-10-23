@@ -1,0 +1,72 @@
+//out:../css/
+@import "./base.less";
+@fontsize: 37.5rem;
+header {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 (15 / @fontsize);
+  height: (44 / @fontsize);
+  // background-color: pink;
+  line-height: (44 / @fontsize);
+  .icon-left {
+    font-size: (22 / @fontsize);
+  }
+  h3 {
+    font-size: (17 / @fontsize);
+  }
+  .note {
+    color: #2cb5a5;
+    font-size: (15 / @fontsize);
+  }
+}
+.banner {
+  text-align: center;
+  margin-top: (30 / @fontsize);
+  margin-bottom: (34 / @fontsize);
+  .img {
+    width: (240 / @fontsize);
+    height: (206 / @fontsize);
+  }
+  p {
+    margin-left: (107 / @fontsize);
+    margin-right: (107 / @fontsize);
+    margin-top: (18 / @fontsize);
+    span {
+      color: #16c2a3;
+    }
+  }
+}
+.type {
+  // margin-top: (33.5 / @fontsize);
+  padding: 0 (15 / @fontsize);
+  li {
+    margin-bottom: (15 / @fontsize);
+    padding: 0 (15 / @fontsize);
+    height: (78 / @fontsize);
+    border: 1px solid #ededed;
+    border-radius: (4 / @fontsize);
+    a {
+      display: flex;
+      align-items: center;
+      height: (78 / @fontsize);
+      img {
+        margin-right: (14 / @fontsize);
+        width: (40 / @fontsize);
+        height: (40 / @fontsize);
+      }
+      .txt {
+        flex: 1;
+        h4 {
+          font-size: (16 / @fontsize);
+          color: #3c3e42;
+          line-height: (24 / @fontsize);
+        }
+        p {
+          font-size: (13 / @fontsize);
+          color: #848484;
+          line-height: (20 / @fontsize);
+        }
+      }
+    }
+  }
+}
